@@ -555,7 +555,7 @@
               <dfn data-dfn-for="Geolocation">[[\watchIDs]]</dfn>
             </td>
             <td>
-              Initialized as an empty [=list=] of {{unsigned long}}
+              Initialized as an empty [=list=] of {{long}}
               [=list/item|items=].
             </td>
           </tr>
@@ -608,8 +608,8 @@
               </li>
             </ol>
           </li>
-          <li>Let |watchId:unsigned long| be an [=implementation-defined=]
-          {{unsigned long}} that is greater than zero.
+          <li>Let |watchId:long| be an [=implementation-defined=]
+          {{long}} that is greater than zero.
           </li>
           <li>[=List/Append=] |watchId| to [=this=]'s
           {{Geolocation/[[watchIDs]]}}.
@@ -643,7 +643,7 @@
           |geolocation:Geolocation|, a {{PositionCallback}}
           |successCallback:PositionCallback|, a {{PositionErrorCallback?}}
           |errorCallback:PositionErrorCallback?|, a {{PositionOptions}}
-          |options:PositionOptions|, and an optional |watchId:unsigned long|:
+          |options:PositionOptions|, and an optional |watchId:long|:
         </p>
         <ol class="algorithm">
           <li>Let |watchIDs:List| be |geolocation|'s
@@ -770,7 +770,7 @@
           {{PositionCallback}} |successCallback:PositionCallback|, a
           {{PositionErrorCallback?}} |errorCallback:PositionErrorCallback?|,
           {{PositionOptions}} |options:PositionOptions|, and an optional
-          |watchId:unsigned long|.
+          |watchId:long|.
         </p>
         <ol class="algorithm">
           <li>If |watchId| was passed and |geolocation|'s
