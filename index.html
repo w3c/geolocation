@@ -37,7 +37,7 @@ ul.index{columns:30ch;column-gap:1.5em}ul.index li{list-style:inherit}ul.index l
 <style>
 .mdn{min-width:0;margin-top:3rem;font-size:.75em;position:absolute;right:.3em}.mdn details{z-index:10;box-sizing:border-box;width:100%;margin:1px 0;padding:0 .4em .4em;position:relative}.mdn details[open]{background:#fff;background:var(--indextable-hover-bg,#fff);color:var(--indextable-hover-text,black);min-width:25ch;max-width:32ch;box-shadow:0 1em 3em -.4em #0000004d,0 0 1px 1px #0000000d;box-shadow:0 1em 3em -.4em var(--tocsidebar-shadow,#0000004d), 0 0 1px 1px var(--tocsidebar-shadow,#0000000d);z-index:11;border-radius:2px;margin-bottom:.4em}.mdn summary{text-align:right;cursor:default;margin-right:-.4em}.mdn summary span{color:var(--bg,#fff);background-color:#000;background-color:var(--text,#000);padding:3px;font-family:zillaslab,Palatino,Palatino Linotype,serif;display:inline-block}.mdn a{word-break:break-all;display:inline-block}.mdn p{margin:0}.mdn .engines-all{color:#058b00}.mdn .engines-some{color:#b00}.mdn table{width:100%;font-size:.9em}.mdn td{border:none}.mdn td:nth-child(2){text-align:right}.mdn .nosupportdata{margin:0;font-style:italic}.mdn tr:before{content:"";background:50%/contain no-repeat;width:1.5em;height:1.5em;font-size:.75em;display:table-cell}.mdn .no,.mdn .unknown{color:#ccc;filter:grayscale()}.mdn .no:before,.mdn .unknown:before{opacity:.5}.mdn .chrome:before,.mdn .chrome_android:before{background-image:url(https://www.w3.org/assets/logos/browser-logos/chrome/chrome.svg)}.mdn .edge:before,.mdn .edge_mobile:before{background-image:url(https://www.w3.org/assets/logos/browser-logos/edge/edge.svg)}.mdn .firefox:before,.mdn .firefox_android:before{background-image:url(https://www.w3.org/assets/logos/browser-logos/firefox/firefox.svg)}.mdn .opera:before,.mdn .opera_android:before{background-image:url(https://www.w3.org/assets/logos/browser-logos/opera/opera.svg)}.mdn .safari:before{background-image:url(https://www.w3.org/assets/logos/browser-logos/safari/safari.svg)}.mdn .safari_ios:before{background-image:url(https://www.w3.org/assets/logos/browser-logos/safari-ios/safari-ios.svg)}.mdn .samsunginternet_android:before{background-image:url(https://www.w3.org/assets/logos/browser-logos/samsung-internet/samsung-internet.svg)}.mdn .webview_android:before{background-image:url(https://www.w3.org/assets/logos/browser-logos/android-webview/android-webview.png)}
 </style>
-<meta name="revision" content="ac0c4fce93ac83270b87c726c799c943d9842713">
+<meta name="revision" content="5e8524c804b50edd22b3dbbb3c0c389ca2831e26">
 <meta name="description" content="Geolocation provides access to geographical location information
         associated with the hosting device.">
 <style>
@@ -87,7 +87,7 @@ var[data-type]{position:relative}var[data-type]:before,var[data-type]:after{opac
   "xref": "web-platform",
   "errata": "https://w3c.github.io/geolocation/errata.html",
   "latestVersion": "https://www.w3.org/TR/geolocation/",
-  "gitRevision": "ac0c4fce93ac83270b87c726c799c943d9842713",
+  "gitRevision": "5e8524c804b50edd22b3dbbb3c0c389ca2831e26",
   "publishISODate": "2026-12-23T00:00:00.000Z",
   "generatedSubtitle": "W3C Editor's Draft 23 December 2026"
 }</script>
@@ -1335,9 +1335,8 @@ callback <dfn data-export="" data-dfn-type="callback" id="dom-positionerrorcallb
                   <li>If <var data-type="GeolocationPosition">cachedPosition</var> is not null, and
                   <var data-type="PositionOptions">options</var>.<a data-link-type="idl" href="#dom-positionoptions-maximumage" class="internalDFN" id="ref-for-dom-positionoptions-maximumage-2"><code>maximumAge</code></a> is greater than 0:
                     <ol>
-                      <li>Let <var>cacheTime</var> be <var data-type="EpochTimeStamp">acquisitionTime</var> minus the
-                      value of the <var data-type="PositionOptions">options</var>.<a data-link-type="idl" href="#dom-positionoptions-maximumage" class="internalDFN" id="ref-for-dom-positionoptions-maximumage-3"><code>maximumAge</code></a>
-                      member.
+                      <li>Let <var>cacheTime</var> be <var data-type="EpochTimeStamp">acquisitionTime</var> minus the value
+                      of the <var data-type="PositionOptions">options</var>.<a data-link-type="idl" href="#dom-positionoptions-maximumage" class="internalDFN" id="ref-for-dom-positionoptions-maximumage-3"><code>maximumAge</code></a> member.
                       </li>
                       <li>If <var data-type="GeolocationPosition">cachedPosition</var>'s
                       <a data-link-type="idl" href="#dom-geolocationposition-timestamp" class="internalDFN" id="ref-for-dom-geolocationposition-timestamp-1"><code>timestamp</code></a>'s value is greater than
